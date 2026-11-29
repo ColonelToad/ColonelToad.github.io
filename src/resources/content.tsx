@@ -95,12 +95,12 @@ const about: About = {
     display: true,
     title: "Introduction",
     description: (
-      <>
+      <Text>
         Christopher is a software engineer based in Orlando, Florida, building intuitive
         products and open source tools. He writes about engineering and design on{" "}
         <a href="https://christopheronyiuke.substack.com/">Substack</a>. Open to remote
         roles and relocation across the US.
-      </>
+      </Text>
     ),
   },
   work: {
@@ -108,44 +108,31 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "University of Central Florida",
+        timeframe: "Jan 2023 – May 2025",
+        role: "Machine Learning Research Assistant",
         achievements: [
-          <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
-          </>,
-          <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
-          </>,
-        ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
-            width: 16,
-            height: 9,
-          },
+          "Implemented a physics-informed approach to multimodal detection using Maxwell inverse-scattering priors; developed a Bayesian physics-informed neural network in PyTorch and Pyro to investigate performance with limited training data.",
+          "Built ingestion, versioning, and preprocessing workflows for training datasets on AWS S3; benchmarked model accuracy, training-data requirements, and inference latency under deployment constraints.",
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "University of Central Florida",
+        timeframe: "Sep 2022 – Sep 2024",
+        role: "Hardware Research Assistant",
         achievements: [
-          <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
-          </>,
-          <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
-          </>,
+          "Built a Python graph-analysis tool to identify recurring computational patterns in transformer models for compute-in-memory hardware; produced the initial research artifact for the lab's CIM work.",
         ],
-        images: [],
+      },
+      {
+        company: "Transtek International Group",
+        timeframe: "May 2023 – Aug 2023",
+        role: "Software Engineering Intern",
+        achievements: [
+          "Designed and ran experiments to characterize an automotive component's behavior under varying conditions; developed a five-class classification proof of concept to investigate its use in roadway assessment.",
+          "Shaped the experimental and modeling workflow within a four-person civil and software engineering team, supporting an ongoing Department of Transportation roadway-assessment project.",
+          "Built a C++/Python pipeline to consolidate experimental data from existing spreadsheets, adding validation and structured persistence to support model development and evaluation.",
+        ],
       },
     ],
   },
@@ -154,12 +141,8 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
-      },
-      {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "University of Central Florida",
+        description: <>B.S. in Computer Engineering · Aug 2020 – May 2025</>,
       },
     ],
   },
@@ -168,59 +151,37 @@ const about: About = {
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
-        description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
-        ),
+        title: "Languages",
+        description: <>Primary languages I use for systems, research, and product work.</>,
         tags: [
-          {
-            name: "Figma",
-            icon: "figma",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
+          { name: "Python", icon: "python" },
+          { name: "Rust", icon: "rust" },
+          { name: "C++20", icon: "cplusplus" },
+          { name: "C", icon: "c" },
+          { name: "TypeScript", icon: "typescript" },
+          { name: "SQL" },
+          { name: "Java", icon: "java" },
         ],
       },
       {
-        title: "Next.js",
-        description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
-        ),
+        title: "Scientific Computing & ML",
+        description: <>Libraries I use for numerical modeling and machine learning.</>,
         tags: [
-          {
-            name: "JavaScript",
-            icon: "javascript",
-          },
-          {
-            name: "Next.js",
-            icon: "nextjs",
-          },
-          {
-            name: "Supabase",
-            icon: "supabase",
-          },
+          { name: "PyTorch", icon: "pytorch" },
+          { name: "NumPy", icon: "numpy" },
+          { name: "Polars", icon: "polars" },
         ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
+      },
+      {
+        title: "Systems & Development",
+        description: <>Tools and platforms I use to build, test, and ship software.</>,
+        tags: [
+          { name: "Linux", icon: "linux" },
+          { name: "Docker", icon: "docker" },
+          { name: "AWS (S3, EC2)", icon: "aws" },
+          { name: "GitHub Actions", icon: "githubactions" },
+          { name: "Git", icon: "git" },
+          { name: "CMake", icon: "cmake" },
         ],
       },
     ],
